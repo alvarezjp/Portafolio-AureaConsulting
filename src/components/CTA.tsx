@@ -1,30 +1,38 @@
 import React from 'react';
-import { ArrowRight, Phone, Mail } from 'lucide-react';
+import { Phone, Mail, ArrowRight } from 'lucide-react';
 
 const CTA = () => {
   return (
-    <section className="py-20 bg-gradient-to-br from-blue-600 via-blue-700 to-slate-800">
+    <section className="bg-blue-700 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">
-            ¿Listo para transformar tu negocio?
+        <div className="py-20 text-center">
+          <h2 className="text-4xl font-extrabold mb-4">
+            ¿Listo para llevar tu empresa al siguiente nivel?
           </h2>
-          <p className="text-lg lg:text-xl text-blue-100 mb-8 leading-relaxed">
-            Conversemos sobre cómo podemos ayudarte a crecer. Solicita una asesoría gratuita 
-            y descubre el potencial de tu empresa.
+          <p className="text-blue-200 text-lg mb-10 max-w-3xl mx-auto">
+            Descubre cómo nuestras soluciones personalizadas pueden impulsar tu crecimiento.
+            No esperes más para transformar tu negocio.
           </p>
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-            <button className="bg-yellow-600 hover:bg-yellow-500 text-white px-8 py-4 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-2 shadow-lg hover:shadow-xl">
+            <a
+              href="https://wa.me/56223456789"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-yellow-600 hover:bg-yellow-500 text-white px-8 py-4 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-2 shadow-lg hover:shadow-xl"
+            >
               <Phone className="w-5 h-5" />
               Agendar consulta gratuita
               <ArrowRight className="w-5 h-5" />
-            </button>
-            <button className="border-2 border-white text-white hover:bg-white hover:text-blue-700 px-8 py-4 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-2">
+            </a>
+            <a
+              href="#contacto"
+              className="border-2 border-white text-white hover:bg-white hover:text-blue-700 px-8 py-4 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-2"
+            >
               <Mail className="w-5 h-5" />
               Enviar mensaje
-            </button>
+            </a>
           </div>
 
           {/* Contact Info */}

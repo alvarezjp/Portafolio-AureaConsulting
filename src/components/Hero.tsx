@@ -7,7 +7,7 @@ const Hero = () => {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg"
+          src="/images/hero-background.jpeg"
           alt="Equipo profesional en reunión"
           className="w-full h-full object-cover"
         />
@@ -37,13 +37,10 @@ const Hero = () => {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4">
-            <button className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-2 shadow-lg hover:shadow-xl">
+            <a href="#contacto" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-2 shadow-lg hover:shadow-xl">
               Habla con un consultor
               <ArrowRight className="w-5 h-5" />
-            </button>
-            <button className="border-2 border-white text-white hover:bg-white hover:text-slate-900 px-8 py-4 rounded-lg font-medium transition-all duration-300">
-              Ver nuestros casos de éxito
-            </button>
+            </a>
           </div>
 
           {/* Stats */}

@@ -53,10 +53,10 @@ const Header = () => {
                 {item.label}
               </a>
             ))}
-            <button className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-md text-sm font-medium transition-colors duration-300 flex items-center gap-2">
+            <a href="#contacto" className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-md text-sm font-medium transition-colors duration-300 flex items-center gap-2">
               <Phone className="w-4 h-4" />
               Agendar consulta
-            </button>
+            </a>
           </nav>
 
           {/* Mobile menu button */}
@@ -90,10 +90,10 @@ const Header = () => {
                   {item.label}
                 </a>
               ))}
-              <button className="w-full text-left bg-blue-600 hover:bg-blue-700 text-white px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300 flex items-center gap-2 mt-2">
+              <a href="#contacto" onClick={() => setIsMenuOpen(false)} className="w-full text-left bg-blue-600 hover:bg-blue-700 text-white px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300 flex items-center gap-2 mt-2">
                 <Phone className="w-4 h-4" />
                 Agendar consulta
-              </button>
+              </a>
             </div>
           </div>
         )}
